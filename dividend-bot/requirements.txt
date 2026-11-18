@@ -1,4 +1,0 @@
-pandas==2.2.1
-pandas_ta==0.3.14b0
-requests==2.31.0
-python-dotenv==1.0.1
